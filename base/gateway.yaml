@@ -17,7 +17,7 @@ spec:
       automountServiceAccountToken: false
       containers:
       - name: gateway
-        image: ghcr.io/zhangguangyan/demo/gateway:85f12d1
+        image: ghcr.io/zhangguangyan/demo/gateway:e226def
         imagePullPolicy: IfNotPresent
         ports:
         - name: http

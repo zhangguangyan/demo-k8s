@@ -7,5 +7,8 @@ spec:
     spec:
       restartPolicy: Never
       containers:
-      - image: ghcr.io/zhangguangyan/demo/db-migration
+      - image: ghcr.io/zhangguangyan/demo/db-migration:e226def
         name: db-migration
+        envFrom:
+        - secretRef:
+            name: pg-secret  
