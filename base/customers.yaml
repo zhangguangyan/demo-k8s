@@ -17,7 +17,7 @@ spec:
       automountServiceAccountToken: false
       containers:
       - name: customers
-        image: ghcr.io/zhangguangyan/demo/customers:e226def
+        image: ghcr.io/zhangguangyan/demo/customers:495c80b
         imagePullPolicy: IfNotPresent
         envFrom:
         - secretRef:

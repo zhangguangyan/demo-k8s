@@ -2,13 +2,18 @@ apiVersion: batch/v1
 kind: Job
 metadata:
   name: db-migration
+  namespace: business-demo
 spec:
   template:
     spec:
       restartPolicy: Never
       containers:
-      - image: ghcr.io/zhangguangyan/demo/db-migration:e226def
+      - image: ghcr.io/zhangguangyan/demo/db-migration:495c80b
         name: db-migration
+        args: ["--wait", "--no-dump-schema", "up"]
         envFrom:
         - secretRef:
-            name: pg-secret  
+            name: pg-secret
+        env:
+        - name: DATABASE_URL
+          value: postgres://$(POSTGRES_USER):$(POSTGRES_PASSWORD)@pg-0.pg.default.svc:5432/demo_db?sslmode=disable

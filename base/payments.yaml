@@ -17,7 +17,7 @@ spec:
       automountServiceAccountToken: false
       containers:
       - name: payments
-        image: ghcr.io/zhangguangyan/demo/payments:e226def
+        image: ghcr.io/zhangguangyan/demo/payments:495c80b
         imagePullPolicy: IfNotPresent
         ports:
         - name: http

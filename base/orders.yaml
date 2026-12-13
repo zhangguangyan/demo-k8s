@@ -17,7 +17,7 @@ spec:
       automountServiceAccountToken: false
       containers:
       - name: orders
-        image: ghcr.io/zhangguangyan/demo/orders:e226def
+        image: ghcr.io/zhangguangyan/demo/orders:495c80b
         imagePullPolicy: IfNotPresent
         ports:
         - name: http
